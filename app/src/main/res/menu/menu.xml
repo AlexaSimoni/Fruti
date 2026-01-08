@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item android:title="Check"
+        android:id="@+id/check_answers"
+        app:showAsAction="always"
+        android:icon="@drawable/check_answers"
+        android:visible="false"
+        ></item>
+    <item
+        android:title="SettingMenu"
+        android:id="@+id/setting_menu"
+        android:visible="false">
+        </item>
+    <item android:title="Stage"
+        android:id="@+id/stage_select"
+        app:showAsAction="never"
+        android:visible="false"
+        ></item>
+    <item android:title="Answers"
+        android:id="@+id/show_answers"
+        app:showAsAction="never"
+        android:visible="false"
+        ></item>
+    <item android:title="Setting"
+        android:id="@+id/show_setting"
+        app:showAsAction="never"
+        android:visible="false"
+        ></item>
+
+        <item
+        android:title="Help"
+        android:id="@+id/call_help"
+        app:showAsAction="never"
+        android:visible="false">
+    <menu>
+
+        <item
+            android:title="Phone call"
+            android:id="@+id/call_phone"
+            app:showAsAction="never"
+            android:visible="false"
+            ></item>
+        <item
+            android:title="Send message"
+            android:id="@+id/message"
+            app:showAsAction="never"
+            android:visible="false"
+            ></item>
+
+
+    </menu>
+    </item>
+
+
+</menu>

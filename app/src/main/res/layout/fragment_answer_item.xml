@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/answer_item">
+    <!--<?? tools:context=".word_item">-->
+
+    <ImageView
+        android:id="@+id/picImage2"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="5dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+    <TextView
+        android:id="@+id/ans2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:text=""
+        android:visibility="visible"
+        app:layout_constraintStart_toEndOf="@+id/comment2"
+        app:layout_constraintTop_toTopOf="@id/comment2" />
+
+    <TextView
+        android:id="@+id/userAns2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:layout_marginBottom="5dp"
+        android:text=""
+        android:enabled="true"
+        android:visibility="visible"
+        app:layout_constraintStart_toEndOf="@id/picImage2"
+        app:layout_constraintBottom_toBottomOf="@id/picImage2" />
+
+    <TextView
+        android:id="@+id/comment2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:text=""
+        android:visibility="visible"
+        app:layout_constraintStart_toEndOf="@+id/userAns2"
+        app:layout_constraintTop_toTopOf="@id/userAns2" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
